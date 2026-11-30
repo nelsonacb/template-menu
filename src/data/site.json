@@ -1,0 +1,46 @@
+{
+  "name": "Restaurante La Brisa",
+  "tagline": "Cocina cubana frente al mar. Pide por WhatsApp.",
+  "lang": "es",
+  "currency": "CUP",
+  "whatsapp": "5351234567",
+  "whatsappMessage": "Hola, quiero hacer un pedido / reservación.",
+  "address": "Calle 5ta e/ 10 y 12, Miramar, La Habana",
+  "mapUrl": "https://maps.google.com/?q=Miramar+La+Habana",
+  "hours": "Todos los días, 12:00 pm a 11:00 pm",
+  "credit": { "text": "Página hecha por Vitrina Digital", "url": "https://wa.me/5350000000" },
+  "categories": [
+    {
+      "id": "entradas",
+      "title": "Entradas",
+      "items": [
+        { "name": "Tostones con ajo", "description": "Plátano verde frito con mojo de ajo.", "price": 900 },
+        { "name": "Croquetas caseras", "description": "Seis unidades, de jamón y queso.", "price": 1200 }
+      ]
+    },
+    {
+      "id": "platos",
+      "title": "Platos fuertes",
+      "items": [
+        { "name": "Ropa vieja", "description": "Res desmenuzada, arroz blanco, frijoles y maduros.", "price": 3200, "tag": "Más pedido" },
+        { "name": "Pargo frito", "description": "Entero, con ensalada y yuca con mojo.", "price": 4500 },
+        { "name": "Pollo asado", "description": "Medio pollo con congrí y ensalada.", "price": 3000 }
+      ]
+    },
+    {
+      "id": "postres",
+      "title": "Postres",
+      "items": [
+        { "name": "Flan de leche", "description": "Con caramelo casero.", "price": 800 }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "title": "Bebidas",
+      "items": [
+        { "name": "Jugo natural", "description": "Guayaba, mango o piña.", "price": 600 },
+        { "name": "Mojito", "description": "Ron, hierbabuena, limón y azúcar.", "price": 1500 }
+      ]
+    }
+  ]
+}

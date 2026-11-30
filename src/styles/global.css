@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Para cambiar la marca de un cliente, edita solo estos colores */
+@theme {
+  --color-ink: #14231f;
+  --color-paper: #f7f9f8;
+  --color-brand: #0e7c86;
+  --color-mango: #f2b134;
+  --color-muted: #55645f;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--color-paper); color: var(--color-ink); }
+:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
